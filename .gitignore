@@ -1,0 +1,9 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Editor settings
+.vscode/
+
+# Old zipped copy of the package (the package is versioned in MIT/)
+MIT.zip
