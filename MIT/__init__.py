@@ -4,6 +4,7 @@ from .physics import (
     Aphi_to_cartesian,
     primary_field,
     coulomb_kernel,
+    gradient_matrices,
     partial_correction,
 )
 from .conductivity import make_sigma_map
@@ -18,6 +19,7 @@ __all__ = [
     "Aphi_to_cartesian",
     "primary_field",
     "coulomb_kernel",
+    "gradient_matrices",
     "partial_correction",
     "make_sigma_map",
     "MITScanner",
